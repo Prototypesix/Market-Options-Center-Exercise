@@ -1,0 +1,28 @@
+.amoirie {
+    font-size: 1px;
+    background: black;
+}
+
+.souspage {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: black;
+    font-size: x-large;
+    color: white;
+}
+
+.arrangement {
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-wrap: wrap;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: blue;
+}

@@ -1,0 +1,27 @@
+body {
+    background: whitesmoke;
+}
+
+.nom {
+    font-size: 50px;
+}
+
+.motif {
+    background-color: skyblue;
+    border-radius: 100% 0% 0% 100% / 0% 35% 100% 96%;
+}
+
+.turl {
+    background-color: beige;
+    border-radius: 50% 72% 88% 29% / 0% 51% 49% 68%;
+}
+
+.part {
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+    grid-template-columns: 1fr 2fr;
+}
+
+.conducteur {
+    margin-right: 20px;
+}

@@ -1,0 +1,65 @@
+.banner {
+    font-size: 20px;
+    background: linear-gradient(to right, #000046, #1CB5E0);
+}
+
+.box {
+    font-size: 40px;
+    border: 23px 23px 23px 23px solid;
+}
+
+h1 {
+    width: 350px;
+    margin: auto;
+}
+
+.box {
+    height: 150px;
+    border: black solid;
+}
+
+.conteneur {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 200px 200px 200px;
+    gap: 100px;
+}
+
+.element1 {
+    width: 250px;
+    background-color: blue;
+    margin: 8px;
+    padding: 20px;
+}
+
+.element2 {
+    width: 250px;
+    background-color: orange;
+    margin: 8px;
+    padding: 20px;   
+}
+
+.element3 {
+    width: 250px;
+    background-color: red;
+    margin: 8px;
+    padding: 20px;
+}
+
+td, th {
+    border: black solid;
+    padding: 50px;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+}
+
+fieldset {
+    background-color: aquamarine;
+}
+
+legend {
+    color: red;
+}

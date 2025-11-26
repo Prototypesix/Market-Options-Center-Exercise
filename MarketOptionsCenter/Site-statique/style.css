@@ -1,0 +1,59 @@
+body {
+    background-color: whitesmoke;
+}
+
+.referenciel {
+    display: flex;
+}
+
+.blog, .ban {
+    border: solid;
+    border-radius: 1em;
+    border-color: orange;
+    background: orange;
+}
+
+.discussion {
+    color: white;
+    border: solid;
+    border-radius: 1em;
+}
+
+.alltext {
+    position: relative;
+}
+
+.alltext img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text {
+    position: absolute;
+    top: 10%;
+    padding: 300px;
+    font-size: x-large;
+}
+
+.logo-bas {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: antiquewhite;
+}
+
+.mark {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-content: space-around;
+    background-color: antiquewhite;
+}
+
+@media screen and (max-width: 1455px) {
+
+    .image {
+        width: auto;
+        height: auto;
+    }
+}

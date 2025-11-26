@@ -1,0 +1,22 @@
+p {
+    color: brown;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-style: thin;
+    text-decoration: underline;
+}
+
+img:hover {
+    opacity: 0.5;
+}
+
+img:hover + h1 {
+    color: brown;
+}
+
+.image {
+    width: 900px;
+    height: 800px;
+    margin: auto;
+    order: var(lef)
+}
